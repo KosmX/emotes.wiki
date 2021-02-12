@@ -7,7 +7,9 @@ however if you want to comment you should add it to a comment field
 "comment": "just a random comment"
 ```
 Emotecraft will warn for every unknown field except comment  
-**bold** type will indicate required fields (others are optional)
+**bold** type will indicate required fields (others are optional)  
+<br>
+Emotecraft is using a keyframe based animation.  
 <br>
  - "version" int : emote.json format version (currently using 1)
  - "name" **string** : Emote name, MC format codes can be used
