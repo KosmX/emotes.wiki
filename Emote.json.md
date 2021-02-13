@@ -7,21 +7,20 @@ however if you want to comment you should add it to a comment field
 "comment": "just a random comment"
 ```
 Emotecraft will warn for every unknown field except comment  
-**bold** type will indicate required fields (others are optional)  
+**bold** type will indicate required fields (others are optional)
 <br>
-Emotecraft is using a keyframe based animation.  
-<br>
- - "version" int : emote.json format version (currently using 1)
+ - "version" int : emote.json format version (currently using 2)
  - "name" **string** : Emote name, MC format codes can be used
  - "author" string : The author of the emote
  - "description: string : Emote description
  - "emote" **json object** : The emote itself
-	 - "beginTick" int : The first tick of the emote. (if > 0, it will give a little time to move to the beginning pose)
+	 - "beginTick" int : The first tick of the emote. (if > 0, it will give a little time to move to the begin pose)
 	 - "endTick" **int** : The last tick of the emote
 	 - "stopTick" int : Give time to move back to the normal pose, after the end of the emote
 	 - "isLoop" boolean : true if the emote is looped
 	 - "returnTick" int : where to return after the endTick, if looped
 	 - "degrees: boolean : true, if rotation values are in degrees (instead of radians)
+	 - "easeBeforeKeyframe" boolean : easing function stored at the keyframe after(T)/before(F) the easing - v2
 	 - "moves" **json array** : The keyframes
 		 - json object : The keyframe (if there is zero of these, there is no emote)
 			 - "tick" **int** : The keyframe's location in Minecraft ticks (20tick/s)
