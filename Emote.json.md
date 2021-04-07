@@ -32,4 +32,4 @@ Emotecraft will warn for every unknown field except comment
 
 
 for lawyers:
-This format in under the same [license](https://github.com/KosmX/emotes/blob/1.16/LICENSE) as the mod
+This format in under the same [license](https://github.com/KosmX/emotes/blob/development/LICENSE) as the mod
