@@ -19,8 +19,9 @@ Emotecraft will warn for every unknown field except comment
 	 - "stopTick" int : Give time to move back to the normal pose, after the end of the emote
 	 - "isLoop" boolean : true if the emote is looped
 	 - "returnTick" int : where to return after the endTick, if looped
-	 - "degrees: boolean : true, if rotation values are in degrees (instead of radians)
+	 - "degrees" boolean : true, if rotation values are in degrees (instead of radians)
 	 - "easeBeforeKeyframe" boolean : easing function stored at the keyframe after(T)/before(F) the easing - v2
+	 - "nsfw" boolean : true if emote is NSFW (Not Safe From Work)
 	 - "moves" **json array** : The keyframes
 		 - json object : The keyframe (if there is zero of these, there is no emote)
 			 - "tick" **int** : The keyframe's location in Minecraft ticks (20tick/s)
