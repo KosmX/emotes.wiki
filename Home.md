@@ -5,4 +5,4 @@ https://kosmx.gitbook.io/emotecraft/
 <br>
 There is the Emotecraft API documentation.
 
-left side, pages.
+~left~ right side, pages.
