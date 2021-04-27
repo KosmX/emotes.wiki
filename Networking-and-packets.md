@@ -1,3 +1,5 @@
+#This is outdated. Don't use it
+
 Our story begins with a player, who presses the Play button...   
 but this is not important now.   
 But keep in mind that the Fabric server and Bukkit server does the exact same, just the implementation is different
