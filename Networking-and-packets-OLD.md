@@ -1,4 +1,4 @@
-# This is outdated. Don't use it
+# This is outdated. Don't use it, This was used before 2.0 (1.x)
 
 Our story begins with a player, who presses the Play button...   
 but this is not important now.   
