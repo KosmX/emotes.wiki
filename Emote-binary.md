@@ -32,4 +32,5 @@ The mod does **not** send any extra data in the message, even in [Forge](https:/
 ## Writing and Reading with EmotesAPI  
 EmotesAPI provides an easy way to write/read emote packets/files.
 For more information, see [kosmx/emotes-proxy-template](https://github.com/KosmX/emotes-proxy-template)  
-https://github.com/KosmX/emotes-proxy-template/blob/a66af81318e86cb663ebcc17f4db7cad6f659db2/src/main/java/io/github/kosmx/example/proxy/serverSideTemplate/ExampleServerNetwork.java#L54
+[`EmotePacket.Builder packetBuilder = new EmotePacket.Builder();`](
+https://github.com/KosmX/emotes-proxy-template/blob/a66af81318e86cb663ebcc17f4db7cad6f659db2/src/main/java/io/github/kosmx/example/proxy/serverSideTemplate/ExampleServerNetwork.java#L54)
