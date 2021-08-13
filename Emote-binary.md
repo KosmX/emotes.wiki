@@ -28,3 +28,8 @@ And are published in emtotesAPI `io.github.kosmx.emotes.common.network.objects`
 Emotecraft exchanges data with emote binary packages. The packet task tells the purpose of a message.  
 Channel is registered in [`emotes:emote`](https://github.com/KosmX/emotes/blob/7b4a3463638b04d9b5cac189fca02252a3ed4ec9/emotesCommon/src/main/java/io/github/kosmx/emotes/common/CommonData.java#L35) [plugin channel](https://wiki.vg/Plugin_channels).  
 The mod does **not** send any extra data in the message, even in [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) implementations.  
+
+## Writing and Reading with EmotesAPI  
+EmotesAPI provides an easy way to write/read emote packets/files.
+For more information, see [kosmx/emotes-proxy-template](https://github.com/KosmX/emotes-proxy-template)  
+https://github.com/KosmX/emotes-proxy-template/blob/a66af81318e86cb663ebcc17f4db7cad6f659db2/src/main/java/io/github/kosmx/example/proxy/serverSideTemplate/ExampleServerNetwork.java#L54
