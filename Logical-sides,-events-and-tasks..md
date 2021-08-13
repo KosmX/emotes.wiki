@@ -24,5 +24,6 @@
   * Register packet receiver
   * When server opens the channel, send config packet
   * Close INetworkInstance on server disconnect
+* Register commands `//TODO`
 
 **And a lot more in emotesMain. Luckily that is a common module**
