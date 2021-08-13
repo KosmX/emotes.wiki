@@ -22,4 +22,9 @@ Using Java [ByteBuffer](https://docs.oracle.com/javase/8/docs/api/java/nio/ByteB
   * module bytes[]
 
 Modules are located in [`emotes/emotesCommon/src/main/java/io/github/kosmx/emotes/common/network/objects/`](https://github.com/KosmX/emotes/tree/dev/emotesCommon/src/main/java/io/github/kosmx/emotes/common/network/objects)  
-And are published in emtotesAPI `io.github.kosmx.emotes.common.network.objects`
+And are published in emtotesAPI `io.github.kosmx.emotes.common.network.objects`  
+
+## Networking  
+Emotecraft exchanges data with emote binary packages. The packet task tells the purpose of a message.  
+Channel is registered in [`emotes:emote`](https://github.com/KosmX/emotes/blob/7b4a3463638b04d9b5cac189fca02252a3ed4ec9/emotesCommon/src/main/java/io/github/kosmx/emotes/common/CommonData.java#L35) [plugin channel](https://wiki.vg/Plugin_channels).  
+The mod does **not** send any extra data in the message, even in [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) implementations.  
