@@ -6,3 +6,5 @@ https://kosmx.gitbook.io/emotecraft/
 There is the Emotecraft API documentation.
 
 ~left~ right side, pages.
+
+## You may need this: [`Emote.json`](https://github.com/KosmX/emotes/wiki/Emote.json)
