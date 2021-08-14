@@ -2,8 +2,9 @@
 
 ## Common on any platform
 1. Implement [EmoteInstance](https://github.com/KosmX/emotes/blob/dev/executor/src/main/java/io/github/kosmx/emotes/executor/EmoteInstance.java) interface
-2. Create a new [Config](https://github.com/KosmX/emotes/blob/dev/emotesCommon/src/main/java/io/github/kosmx/emotes/common/SerializableConfig.java) and load saved data.
-3. Load emotes client and server-side
+2. Register JSON serializer.
+3. Create a new [Config](https://github.com/KosmX/emotes/blob/dev/emotesCommon/src/main/java/io/github/kosmx/emotes/common/SerializableConfig.java) and load saved data.
+4. Load emotes client and server-side
 
 ## Server-side
 ### on load:
