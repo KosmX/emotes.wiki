@@ -13,6 +13,7 @@ Emotecraft will warn for every unknown field except comment
  - "name" **string** : Emote name, MC format codes can be used
  - "author" string : The author of the emote
  - "description: string : Emote description
+ - "uuid" string : Emote UUID. If not exists, Emotecraft will generate a random.
  - "emote" **json object** : The emote itself
 	 - "beginTick" int : The first tick of the emote. (if > 0, it will give a little time to move to the begin pose)
 	 - "endTick" **int** : The last tick of the emote
