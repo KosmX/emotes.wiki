@@ -1,4 +1,4 @@
-# How does the keyframe animation work, its drawbacks, and its integration in Minecraft?
+# How does the keyframe animation work and its drawbacks?
  *This is not a tutorial, but to master it, you must know how it works*  
 
 
